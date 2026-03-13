@@ -1,0 +1,146 @@
+/* Общие стили */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9;
+    color: #333;
+    position: relative;
+}
+
+/* Контейнер страницы */
+.container {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    position: relative;
+    z-index: 1;
+}
+
+/* Приветствие */
+.welcome {
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    position: relative;
+    z-index: 1;
+}
+
+/* Кнопка выхода */
+.logout-button {
+    position: fixed; /* фиксируем кнопку для удобства */
+    top: 20px;
+    left: 20px;
+    background-color: #ff4d4d;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    z-index: 2; /* гарантируем, что кнопка будет над другими элементами */
+}
+
+.logout-button:hover {
+    background-color: #ff6666;
+}
+
+/* Секция парковочных мест */
+.parking-section {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    margin-top: 20px;
+    position: relative;
+    z-index: 1;
+}
+
+/* Парковочное место */
+.parking-spot {
+    width: 100px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 18px;
+    color: white;
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s;
+}
+
+.parking-spot:hover {
+    transform: scale(1.1);
+}
+
+.parking-spot.green {
+    background-color: #28a745;
+}
+
+.parking-spot.yellow {
+    background-color: #ffc107;
+    color: black;
+}
+
+.parking-spot.red {
+    background-color: #dc3545;
+}
+
+.parking-spot.blue {
+    background-color: #007bff;
+}
+
+/* Окно легенды */
+.legend {
+    margin-top: 30px;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: #f8f9fa;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    position: relative;
+    z-index: 1;
+}
+
+.legend-title {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 5px;
+}
+
+.legend-color {
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;
+    border-radius: 3px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.legend-green {
+    background-color: #28a745;
+}
+
+.legend-yellow {
+    background-color: #ffc107;
+}
+
+.legend-red {
+    background-color: #dc3545;
+}
+
+.legend-blue {
+    background-color: #007bff;
+}
